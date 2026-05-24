@@ -1,0 +1,37 @@
+{
+  "company_name": "JM Autolak",
+  "sector": "Autolakering",
+  "primary_color": "#2C3E50",
+  "secondary_color": "#3498DB",
+  "accent_color": "#E74C3C",
+  "tagline": "Professionel autolakering der holder",
+  "description": "JM Autolak har været Aars' foretrukne autolakering i over 20 år. Vi kombinerer traditionelt håndværk med moderne teknologi for at levere førsteklasses lakering, plastreparation og rustbeskyttelse. Vores certificerede teknikere bruger udelukkende kvalitetsmaterialer og det seneste udstyr for at give din bil et flot og holdbart resultat.",
+  "features": [
+    "Lakering & Omlakering",
+    "Plastreparation uden lak",
+    "Rustbeskyttelse & underbehandling",
+    "Forsikringsskader – komplet proces",
+    "Kvalitetsmaterialer & farvematch"
+  ],
+  "about": "JM Autolak blev grundlagt i Aars med en klar mission: at levere autolakering i topkvalitet til både private og erhvervskunder. Vores team af erfarne lakeringsteknikere har samlet over 20 års erfaring med alt fra små lakskader til komplette omlakeringer. Vi investerer løbende i nyeste teknologi og uddannelse for at levere resultater, der overgår forventningerne.",
+  "testimonials": [
+    {
+      "name": "Henrik S.",
+      "role": "Privatkunde, Aars",
+      "quote": "Fantastisk arbejde! Min bil ser ud som ny efter omlakeringen. Hurtig levering og fair priser."
+    },
+    {
+      "name": "Mette K.",
+      "role": "Erhvervskunde",
+      "quote": "Vi bruger JM Autolak til alle vores firmabiler. Professionel behandling og altid i top kvalitet."
+    },
+    {
+      "name": "Anders P.",
+      "role": "Forsikringsskade",
+      "quote": "Hele processen gik glat fra anmeldelse til færdig bil. JM Autolak tog sig af alt med forsikringen."
+    }
+  ],
+  "call_to_action": "Få et uforpligtende tilbud",
+  "contact_email": "info@jmautolak.dk",
+  "style": "modern"
+}
