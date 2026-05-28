@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2T Arkitekt & Ingeniør — Loft- & tagudvikling i Storkøbenhavn</title>
+    <meta name="description" content="2T Arkitekt & Ingeniør — over 20 års erfaring med loft- og tagudvikling. Vi køber loftrum, bygger tagboliger og tagterrasser. Totalrådgivning.">
+    <style>
+:root{--p:#0f172a;--pl:#1e293b;--s:#1e40af;--sl:#3b82f6;--a:#d97706;--ah:#b45309;--t:#1e293b;--tl:#64748b;--bg:#fff;--bga:#f8fafc;--brd:#e2e8f0;--sh:0 1px 3px rgba(0,0,0,.06);--shm:0 4px 12px rgba(0,0,0,.08);--shl:0 12px 32px rgba(0,0,0,.1);--r:12px;--rs:8px;--rl:20px;--tr:all .3s cubic-bezier(.4,0,.2,1)}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;color:var(--t);background:var(--bg);line-height:1.7;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:var(--s);text-decoration:none;transition:var(--tr)}a:hover{color:var(--a)}
+.w{width:100%;max-width:1200px;margin:0 auto;padding:0 1.5rem}
+header{background:rgba(255,255,255,.95);backdrop-filter:blur(12px);box-shadow:var(--sh);position:sticky;top:0;z-index:1000;border-bottom:1px solid var(--brd)}
+.hd{display:flex;justify-content:space-between;align-items:center;padding:.85rem 0}
+.logo{font-size:1.5rem;font-weight:800;color:var(--p);display:flex;align-items:center;gap:.6rem;letter-spacing:-.3px}
+.logom{width:38px;height:38px;background:linear-gradient(135deg,var(--s),var(--sl));border-radius:10px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:1rem}
+nav{display:flex;align-items:center;gap:.25rem}nav a{font-weight:500;color:var(--t);padding:.5rem 1rem;border-radius:var(--rs);font-size:.95rem}nav a:hover{background:var(--bga);color:var(--s)}
+.cta-nav{background:var(--p)!important;color:#fff!important;font-weight:600;padding:.55rem 1.25rem!important;border-radius:50px!important;font-size:.9rem!important;margin-left:.5rem}.cta-nav:hover{background:var(--s)!important;transform:translateY(-1px)}
+.bur{display:none;background:none;border:none;cursor:pointer;padding:.5rem}.bur span{display:block;width:24px;height:2px;background:var(--p);margin:5px 0;transition:var(--tr)}
+.hero{padding:7rem 0 6rem;background:linear-gradient(135deg,var(--p) 0%,#172554 60%,#1e3a5f 100%);color:#fff;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900"><g opacity="0.04"><polygon fill="%23fff" points="0,900 1440,300 1440,900"/></g></svg>');background-size:cover}
+.hero::after{content:'';position:absolute;top:-40%;right:-15%;width:700px;height:700px;background:radial-gradient(circle,rgba(59,130,246,.12) 0%,transparent 70%);border-radius:50%}
+.hg{display:grid;grid-template-columns:1.1fr .9fr;gap:4rem;align-items:center;position:relative;z-index:1}
+.hb{display:inline-flex;align-items:center;gap:.4rem;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.15);padding:.4rem 1rem;border-radius:50px;font-size:.85rem;margin-bottom:1.5rem;animation:fadeInUp .6s forwards .1s}.hb svg{width:14px;height:14px;fill:#fbbf24}
+.hero h1{font-size:3.4rem;font-weight:800;line-height:1.12;margin-bottom:1.5rem;letter-spacing:-1px;animation:fadeInUp .8s forwards .2s}.hero h1 span{color:var(--sl)}
+.hs{font-size:1.15rem;opacity:.88;margin-bottom:2.5rem;max-width:520px;line-height:1.8;animation:fadeInUp .8s forwards .4s}
+.ha{display:flex;gap:1rem;flex-wrap:wrap;animation:fadeInUp .8s forwards .6s}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.9rem 2rem;border-radius:50px;font-weight:600;font-size:1rem;cursor:pointer;transition:var(--tr);border:none;font-family:inherit}.btn svg{width:18px;height:18px;fill:currentColor}
+.btn-p{background:var(--a);color:#fff;box-shadow:0 4px 15px rgba(217,119,6,.3)}.btn-p:hover{background:var(--ah);transform:translateY(-2px);box-shadow:0 6px 20px rgba(217,119,6,.4);color:#fff}
+.btn-o{background:rgba(255,255,255,.08);color:#fff;border:2px solid rgba(255,255,255,.25)}.btn-o:hover{background:rgba(255,255,255,.15);border-color:rgba(255,255,255,.4);transform:translateY(-2px);color:#fff}
+.tc{background:rgba(255,255,255,.07);backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.12);border-radius:var(--rl);padding:2.5rem;max-width:380px;width:100%;animation:fadeInUp .8s forwards .5s;display:flex;justify-content:center}
+.tcl{font-size:.8rem;text-transform:uppercase;letter-spacing:1.5px;opacity:.6;margin-bottom:1.25rem;font-weight:600}
+.ti{display:flex;align-items:center;gap:.75rem;padding:.7rem 0;border-bottom:1px solid rgba(255,255,255,.07);font-size:.95rem}.ti:last-child{border-bottom:none}.ti svg{width:18px;height:18px;fill:#4ade80;flex-shrink:0}
+.gstrip{display:flex;gap:1.5rem;margin-top:1.5rem;padding-top:1.25rem;border-top:1px solid rgba(255,255,255,.07);align-items:center}
+.gb{background:rgba(251,191,36,.15);border:1px solid rgba(251,191,36,.3);border-radius:var(--rs);padding:.4rem .75rem;font-size:.8rem;color:#fbbf24;font-weight:700;display:flex;align-items:center;gap:.3rem}.gb svg{width:14px;height:14px;fill:#fbbf24}
+.sb{background:var(--bg);border-bottom:1px solid var(--brd);padding:2rem 0}
+.sg{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;text-align:center}
+.sn{font-size:2.2rem;font-weight:800;color:var(--s);letter-spacing:-.5px}.sl{font-size:.85rem;color:var(--tl);margin-top:.25rem}
+.sec{padding:5.5rem 0}
+.sh{text-align:center;max-width:680px;margin:0 auto 3.5rem}
+.slbl{display:inline-block;background:rgba(30,64,175,.07);color:var(--s);padding:.35rem 1rem;border-radius:50px;font-size:.8rem;font-weight:700;margin-bottom:1rem;text-transform:uppercase;letter-spacing:.8px}
+.st{font-size:2.4rem;font-weight:800;color:var(--p);margin-bottom:1rem;letter-spacing:-.5px;line-height:1.2}.sd{color:var(--tl);font-size:1.1rem;line-height:1.8}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem}
+.sc{background:var(--bg);border:1px solid var(--brd);border-radius:var(--r);padding:2.25rem;transition:var(--tr);position:relative;overflow:hidden}
+.sc::before{content:'';position:absolute;top:0;left:0;width:100%;height:3px;background:linear-gradient(90deg,var(--s),var(--sl));transform:scaleX(0);transition:var(--tr)}.sc:hover{transform:translateY(-4px);box-shadow:var(--shl);border-color:transparent}.sc:hover::before{transform:scaleX(1)}
+.si{width:56px;height:56px;background:rgba(30,64,175,.08);border-radius:var(--rs);display:flex;align-items:center;justify-content:center;margin-bottom:1.5rem}.si svg{width:28px;height:28px;fill:var(--s)}
+.sc h3{font-size:1.2rem;font-weight:700;color:var(--p);margin-bottom:.75rem;letter-spacing:-.2px}.sc p{color:var(--tl);font-size:.95rem;line-height:1.75}
+.about{background:var(--bga)}.ag{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.ac h2{font-size:2.2rem;font-weight:800;color:var(--p);margin-bottom:1.5rem;letter-spacing:-.5px;line-height:1.2}.ac p{color:var(--tl);margin-bottom:1.2rem;font-size:1.05rem;line-height:1.85}
+.avs{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:2rem}.av{display:flex;align-items:center;gap:.6rem;font-weight:600;color:var(--p);font-size:.95rem}.av svg{width:18px;height:18px;fill:#22c55e;flex-shrink:0}
+.avb{background:linear-gradient(135deg,var(--s),#1e3a8a);border-radius:var(--rl);height:420px;display:flex;align-items:center;justify-content:center;color:#fff;position:relative;overflow:hidden}.avb::before{content:'';position:absolute;top:-30%;right:-20%;width:320px;height:320px;background:radial-gradient(circle,rgba(255,255,255,.08) 0%,transparent 70%);border-radius:50%}.avi{text-align:center;position:relative;z-index:1;padding:2rem}.avi svg{width:64px;height:64px;fill:rgba(255,255,255,.25);margin-bottom:1.25rem}.avi h3{font-size:1.5rem;font-weight:700;margin-bottom:.5rem}.avi p{font-size:.95rem;opacity:.75}
+.gsec{background:linear-gradient(135deg,#fffbeb,#fef3c7);border-top:1px solid #fcd34d;border-bottom:1px solid #fcd34d;padding:3rem 0}
+.gc{display:flex;align-items:center;justify-content:center;gap:3rem;flex-wrap:wrap}
+.gi{display:flex;align-items:center;gap:1rem}.gico{width:56px;height:56px;background:rgba(217,119,6,.12);border-radius:50%;display:flex;align-items:center;justify-content:center}.gico svg{width:28px;height:28px;fill:var(--a)}.gy{font-size:1.5rem;font-weight:800;color:var(--a)}
+.pg{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1rem}
+.pc{background:var(--bg);border:1px solid var(--brd);border-radius:var(--r);padding:1.25rem;transition:var(--tr);display:flex;align-items:center;gap:.75rem}.pc:hover{box-shadow:var(--shm);border-color:var(--sl);transform:translateY(-2px)}
+.pi{width:36px;height:36px;background:rgba(30,64,175,.07);border-radius:var(--rs);display:flex;align-items:center;justify-content:center;flex-shrink:0}.pi svg{width:18px;height:18px;fill:var(--s)}
+.pc h4{font-size:.95rem;font-weight:700;color:var(--p)}.pc p{color:var(--tl);font-size:.82rem}
+.why{background:var(--bga)}.wg{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:1.5rem}
+.wc{background:var(--bg);border-radius:var(--r);padding:2rem;box-shadow:var(--sh);border:1px solid var(--brd);transition:var(--tr)}.wc:hover{box-shadow:var(--shm);transform:translateY(-3px)}
+.wi{width:48px;height:48px;background:rgba(30,64,175,.08);border-radius:var(--rs);display:flex;align-items:center;justify-content:center;margin-bottom:1.25rem}.wi svg{width:24px;height:24px;fill:var(--s)}.wc h3{font-size:1.1rem;font-weight:700;color:var(--p);margin-bottom:.6rem}.wc p{color:var(--tl);font-size:.93rem;line-height:1.7}
+.sarea{background:var(--p);color:#fff;text-align:center}.sarea .slbl{background:rgba(255,255,255,.12);color:rgba(255,255,255,.9)}.sarea .st{color:#fff}.sarea .sd{color:rgba(255,255,255,.75)}
+.atgs{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin-top:2rem}.atg{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.15);padding:.5rem 1.25rem;border-radius:50px;font-size:.9rem;font-weight:500}
+.ctasec{background:linear-gradient(135deg,var(--s),#1e3a8a);color:#fff;text-align:center;position:relative;overflow:hidden}.ctasec::before{content:'';position:absolute;top:-50%;left:-20%;width:600px;height:600px;background:radial-gradient(circle,rgba(255,255,255,.06) 0%,transparent 70%);border-radius:50%}
+.ctac{position:relative;z-index:1;max-width:640px;margin:0 auto}.ctac h2{font-size:2.4rem;font-weight:800;margin-bottom:1rem;letter-spacing:-.5px}.ctac p{font-size:1.15rem;opacity:.85;margin-bottom:2rem;line-height:1.8}
+.ctaa{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+.btnw{background:#fff;color:var(--s);box-shadow:0 4px 15px rgba(0,0,0,.15)}.btnw:hover{background:var(--bga);transform:translateY(-2px);color:var(--s)}
+.cg{display:grid;grid-template-columns:1fr 1.2fr;gap:3rem}
+.cof{margin-bottom:2rem;padding-bottom:2rem;border-bottom:1px solid var(--brd)}.cof:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0}
+.cof h4{font-size:1.05rem;font-weight:700;color:var(--p);margin-bottom:.75rem;display:flex;align-items:center;gap:.5rem}.cof h4 svg{width:18px;height:18px;fill:var(--s)}
+.cdt{display:flex;align-items:flex-start;gap:.75rem;margin-bottom:.75rem}.cdi{width:36px;height:36px;background:rgba(30,64,175,.07);border-radius:var(--rs);display:flex;align-items:center;justify-content:center;flex-shrink:0}.cdi svg{width:16px;height:16px;fill:var(--s)}.cdtTxt{font-size:.93rem;color:var(--tl);line-height:1.6}.cdtTxt strong{display:block;color:var(--p);font-weight:600}
+.cfrm{background:var(--bga);border-radius:var(--rl);padding:2.5rem;border:1px solid var(--brd)}.cfrm h3{font-size:1.3rem;font-weight:700;color:var(--p);margin-bottom:1.75rem}
+.fr{display:grid;grid-template-columns:1fr 1fr;gap:1rem}.fg{margin-bottom:1.25rem}.fg label{display:block;font-weight:600;color:var(--p);margin-bottom:.4rem;font-size:.9rem}
+.fg input,.fg textarea,.fg select{width:100%;padding:.8rem 1rem;border:1px solid var(--brd);border-radius:var(--rs);font-family:inherit;font-size:.95rem;transition:var(--tr);background:var(--bg);color:var(--t)}
+.fg input:focus,.fg textarea:focus{outline:none;border-color:var(--s);box-shadow:0 0 0 3px rgba(30,64,175,.08)}.fg textarea{resize:vertical;min-height:120px}.fsub{width:100%;padding:.9rem;font-size:1rem}
+footer{background:var(--p);color:rgba(255,255,255,.7);padding:4rem 0 1.5rem}
+.fg2{display:grid;grid-template-columns:1.8fr 1fr 1fr 1.2fr;gap:2.5rem;margin-bottom:3rem}
+.fbrand .logo{color:#fff;margin-bottom:1rem}.fbrand p{font-size:.9rem;line-height:1.75;margin-bottom:1.5rem}
+.fsoc{display:flex;gap:.5rem}.fsoc a{width:38px;height:38px;background:rgba(255,255,255,.08);border-radius:50%;display:flex;align-items:center;justify-content:center;transition:var(--tr)}.fsoc a:hover{background:var(--s)}.fsoc svg{width:16px;height:16px;fill:rgba(255,255,255,.7)}.fsoc a:hover svg{fill:#fff}
+.fcol h4{color:#fff;font-size:.95rem;font-weight:700;margin-bottom:1.25rem;letter-spacing:.3px}.fcol a{display:block;color:rgba(255,255,255,.55);font-size:.9rem;padding:.3rem 0;transition:var(--tr)}.fcol a:hover{color:#fff;padding-left:.3rem}
+.fb{border-top:1px solid rgba(255,255,255,.08);padding-top:1.5rem;display:flex;justify-content:space-between;align-items:center;font-size:.83rem;color:rgba(255,255,255,.45)}
+@keyframes fadeInUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:1024px){.hg{grid-template-columns:1fr;gap:3rem}.tc{max-width:100%}.ag{grid-template-columns:1fr;gap:2.5rem}.cg{grid-template-columns:1fr}.fg2{grid-template-columns:1fr 1fr;gap:2rem}}
+@media(max-width:768px){.hero h1{font-size:2.2rem}.hs{font-size:1.05rem}.sg{grid-template-columns:repeat(2,1fr);gap:1.5rem}.sn{font-size:1.8rem}.st{font-size:1.8rem}.sec{padding:3.5rem 0}.pg{grid-template-columns:1fr}.fr{grid-template-columns:1fr}.fg2{grid-template-columns:1fr;gap:2rem}.fb{flex-direction:column;gap:.75rem;text-align:center}.gc{flex-direction:column;gap:1.5rem}nav{display:none}.bur{display:block}nav.active{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:#fff;box-shadow:var(--shl);padding:1rem 1.5rem;border-top:1px solid var(--brd)}nav.active a{padding:.75rem 0;border-bottom:1px solid var(--brd)}nav.active .cta-nav{margin-top:.5rem;justify-content:center;border-bottom:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01ms!important}}
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+<header>
+    <div class="w hd">
+        <a href="#" class="logo"><div class="logom">2T</div>Arkitekt & Ingeniør</a>
+        <nav id="nav">
+            <a href="#tjenester">Tjenester</a>
+            <a href="#om-os">Om os</a>
+            <a href="#projekter">Projekter</a>
+            <a href="#kontakt">Kontakt</a>
+            <a href="tel:+4535134989" class="cta-nav">Ring os</a>
+        </nav>
+        <button class="bur" onclick="document.getElementById('nav').classList.toggle('active')" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="w hg">
+        <div>
+            <div class="hb"><svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg> Børsen Gazelle 2017 & 2018</div>
+            <h1>Lofter umudret <span>potentiale</span> i Storkøbenhavn</h1>
+            <p class="hs">2T Arkitekt & Ingeniør udvikler uudnyttede loft- og tagarealer til nye boliger. Vi køber loftrum, bygger tagboliger og tagterrasser — altid med minimal gener for beboerne.</p>
+            <div class="ha">
+                <a href="#kontakt" class="btn btn-p">Få et uforpligtende møde</a>
+                <a href="#tjenester" class="btn btn-o">Vores tjenester</a>
+            </div>
+        </div>
+        <div class="tc">
+            <div>
+                <div class="tcl">Hvad vi tilbyder</div>
+                <div class="ti"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Køb og udvikling af loftrum</div>
+                <div class="ti"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Tagboliger og tagterrasser</div>
+                <div class="ti"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Totalrådgivning fra A til Z</div>
+                <div class="ti"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Minimal gener for beboere</div>
+                <div class="ti"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Byggesagsgodkendelser inkl.</div>
+                <div class="gstrip"><div class="gb"><svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg> 2017</div><div class="gb"><svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg> 2018</div></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="sb"><div class="w sg">
+    <div><div class="sn">20+</div><div class="sl">Års erfaring</div></div>
+    <div><div class="sn">14</div><div class="sl">Medarbejdere</div></div>
+    <div><div class="sn">50+</div><div class="sl">Gennemførte projekter</div></div>
+    <div><div class="sn">2x</div><div class="sl">Børsen Gazelle</div></div>
+</div></div>
+
+<section class="sec" id="tjenester">
+    <div class="w">
+        <div class="sh"><span class="slbl">Tjenester</span><h2 class="st">Alt inden for loft- og tagudvikling</h2><p class="sd">Fra idé til færdigt byggeri dækker vi alle faser — arkitektur, ingeniør, konstruktion og projektledelse. Ét team, ét ansvar.</p></div>
+        <div class="svc">
+            <div class="sc"><div class="si"><svg viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg></div><h3>Køb af loftrum</h3><p>2T er specialiserede i at udvikle loftarealer til beboelseslejligheder. Vi køber gerne jeres loftarealer. Udnyttede loftarealer udgør unikke værdiskabende aktiver for ejerne og bidrager til udvidelse af foreningens medlemsantal — især ved større renoveringer.</p></div>
+            <div class="sc"><div class="si"><svg viewBox="0 0 24 24"><path d="M12 3L2 12h3v8h14v-8h3L12 3zm0 2.84L18 11v7H6v-7l6-5.16z"/></svg></div><h3>Tagboliger</h3><p>Vi hjælper jer med hele projektet — fra start til slut og sørger for, at byggeriet generer beboerne mindst muligt. Vores kompetencer dækker konstruktioner, installationer, energioptimering, forundersøgelser, byggesags- og økonomistyring samt vedligeholdsplanlægning.</p></div>
+            <div class="sc"><div class="si"><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg></div><h3>Tagterrasser</h3><p>Vi står for arkitekt- og ingeniørarbejdet, udarbejdelse af projekt i skitseform, budget, indhentning af tilbud, myndighedsgodkendelser (inkl. byfornyelse) og tilsyn fra start til slut.</p></div>
+            <div class="sc"><div class="si"><svg viewBox="0 0 24 24"><path d="M20 6h-4V4c0-1.11-.89-2-2-2h-4c-1.11 0-2 .89-2 2v2H4c-1.11 0-1.99.89-1.99 2L2 19c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2zm-6 0h-4V4h4v2z"/></svg></div><h3>Totalrådgivning</h3><p>Fuld totalrådgivning fra idé til færdigt byggeri: skitser, budgetter, myndighedsgodkendelser, energioptimering, tilsyn og minimering af gener for øvrige beboere. Vi klarer byggesager, økonomi og vedligeholdsplanlægning.</p></div>
+        </div>
+    </div>
+</section>
+
+<section class="about" id="om-os">
+    <div class="w ag">
+        <div class="ac">
+            <span class="slbl">Om 2T</span>
+            <h2>Arkitekter, ingeniører og konstruktører — under ét tag</h2>
+            <p>2T Arkitekt & Ingeniør er et rådgivende arkitekt- og ingeniørfirma med speciale i renovering og udvikling af loft- og tagarealer. Vores team består af dygtige medarbejdere med hver deres spidskompetencer, så vi altid kan yde den rette rådgivning i alle byggeprojektets faser — fra idé til færdigt projekt.</p>
+            <p>Vi er med hele vejen og sørger for, at projektet forløber på en måde, således at bygningens øvrige beboere vil være mindst muligt generet. Vi køber gerne loftsarealer til udvikling af nye boliger og hjælper med både tagboliger og tagterrasser.</p>
+            <p>Vores kompetencer dækker konstruktioner, installationer, energioptimering, forundersøgelser, byggesags- og økonomistyring samt vedligeholdsplanlægning. Med base i Holbæk og Roskilde betjener vi primært Storkøbenhavn og Sjælland. Vi har gennemført talrige projekter i København og omegn og har vundet Børsen Gazelle-priser for vores vækst og succes.</p>
+            <div class="avs">
+                <div class="av"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Kvalitet & tillid</div>
+                <div class="av"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Kundefokus</div>
+                <div class="av"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Værdiskabelse</div>
+                <div class="av"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Pålidelighed</div>
+            </div>
+        </div>
+        <div class="avb"><div class="avi">
+            <svg viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+            <h3>2T Arkitekt & Ingeniør</h3>
+            <p>Etableret 2. december 2005<br>CVR: 29197237<br><br>Holbæk • Roskilde<br>Storkøbenhavn</p>
+        </div></div>
+    </div>
+</section>
+
+<section class="gsec"><div class="w gc">
+    <div class="gi"><div class="gico"><svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg></div><div><div class="gy">2017 & 2018</div><div style="font-size:.85rem;color:var(--tl)">Børsen Gazellepriser for vækst og succes</div></div></div>
+    <p style="max-width:500px;color:var(--tl);font-size:.95rem;line-height:1.7">Børsen Gazelleprisen uddeles til Danmarks mest vækstvirksomheder. 2T modtog prisen i både 2017 og 2018 — en dokumentation af vores stærke position.</p>
+</div></section>
+
+<section class="sec" id="projekter">
+    <div class="w">
+        <div class="sh"><span class="slbl">Projekter</span><h2 class="st">Udvalgte projekter i Storkøbenhavn</h2><p class="sd">Vi har gennemført loft- og tagudviklingsprojekter i hele hovedstadsområdet. Her er et udvalg af vores referencer.</p></div>
+        <div class="pg">
+            <div class="pc"><div class="pi"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg></div><div><h4>Købmagergade</h4><p>København</p></div></div>
+            <div class="pc"><div class="pi"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg></div><div><h4>Nørregade</h4><p>København</p></div></div>
+            <div class="pc"><div class="pi"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg></div><div><h4>Molbechsvej</h4><p>København</p></div></div>
+            <div class="pc"><div class="pi"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg></div><div><h4>Konstabelgade</h4><p>Hvidovre</p></div></div>
+            <div class="pc"><div class="pi"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg></div><div><h4>Bramslykkevej</h4><p>Valby</p></div></div>
+            <div class="pc"><div class="pi"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg></div><div><h4>Øster Farimagsgade</h4><p>København</p></div></div>
+            <div class="pc"><div class="pi"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg></div><div><h4>Roskildevej</h4><p>Valby</p></div></div>
+            <div class="pc"><div class="pi"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg></div><div><h4>Vendersgade</h4><p>København</p></div></div>
+            <div class="pc"><div class="pi"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg></div><div><h4>Lergravsvej</h4><p>København</p></div></div>
+            <div class="pc"><div class="pi"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg></div><div><h4>Taastrup Hovedgade</h4><p>Høje Taastrup</p></div></div>
+            <div class="pc"><div class="pi"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg></div><div><h4>Mølle Alle</h4><p>Valby</p></div></div>
+            <div class="pc"><div class="pi"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg></div><div><h4>Kasernevej</h4><p>Holbæk</p></div></div>
+            <div class="pc"><div class="pi"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg></div><div><h4>Algade</h4><p>Roskilde</p></div></div>
+            <div class="pc"><div class="pi"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg></div><div><h4>Holmbladsgade</h4><p>København</p></div></div>
+            <div class="pc"><div class="pi"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg></div><div><h4>Hortensiavej</h4><p>Frederiksberg</p></div></div>
+            <div class="pc"><div class="pi"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg></div><div><h4>Rømersgade</h4><p>København</p></div></div>
+            <div class="pc"><div class="pi"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg></div><div><h4>Søborg Hovedgade</h4><p>Søborg</p></div></div>
+        </div>
+    </div>
+</section>
+
+<section class="why" id="hvorfor">
+    <div class="w">
+        <div class="sh"><span class="slbl">Hvorfor 2T</span><h2 class="st">Det der gør os anderledes</h2></div>
+        <div class="wg">
+            <div class="wc"><div class="wi"><svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg></div><h3>Ét team — alt under ét tag</h3><p>Arkitekter, ingeniører og konstruktører samlet i ét firma. Du får én kontaktperson og én samlet ansvarlig gennem hele projektet.</p></div>
+            <div class="wc"><div class="wi"><svg viewBox="0 0 24 24"><path d="M11.8 10.9c-2.27-.59-3-1.2-3-2.15 0-1.09 1.01-1.85 2.7-1.85 1.78 0 2.44.85 2.5 2.1h2.21c-.07-1.72-1.12-3.3-3.21-3.81V3h-3v2.16c-1.94.42-3.5 1.68-3.5 3.61 0 2.31 1.91 3.46 4.7 4.13 2.5.6 3 1.48 3 2.41 0 .69-.49 1.79-2.7 1.79-2.06 0-2.87-.92-2.98-2.1h-2.2c.12 2.19 1.76 3.42 3.68 3.83V21h3v-2.15c1.95-.37 3.5-1.5 3.5-3.55 0-2.84-2.43-3.81-4.7-4.4z"/></svg></div><h3>Vi køber jeres loftrum</h3><p>2T køber gerne jeres uudnyttede loftarealer og udvikler dem til nye boliger. En unik værdiskaber for boligforeninger og ejere.</p></div>
+            <div class="wc"><div class="wi"><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg></div><h3>Minimal gener for beboere</h3><p>Vi planlægger byggeriet omhyggeligt for at minimere støv, støj og forstyrrelser. Det er en af vores kerneværdier.</p></div>
+            <div class="wc"><div class="wi"><svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg></div><h3>20+ års erfaring</h3><p>Etableret i 2004. Vi har gennemført over 50 projekter i København og omegn og kender alle facetter af loft- og tagudvikling.</p></div>
+            <div class="wc"><div class="wi"><svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg></div><h3>Børsen Gazelle 2017 & 2018</h3><p>To år i træk har vi modtaget Børsen Gazelleprisen — en dokumentation af vores vækst, succes og stærke markedsposition.</p></div>
+            <div class="wc"><div class="wi"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg></div><h3>Lokalt forankret på Sjælland</h3><p>Med kontorer i Holbæk og Roskilde har vi rod i lokalområdet og kender de lokale forhold, byregler og myndigheder.</p></div>
+        </div>
+    </div>
+</section>
+
+<section class="sarea"><div class="w">
+    <div class="sh"><span class="slbl">Serviceområde</span><h2 class="st">Vi betjener hele Storkøbenhavn og Sjælland</h2><p class="sd">Med base i Holbæk og Roskilde dækker vi hovedstadsområdet og hele Sjælland.</p></div>
+    <div class="atgs">
+        <span class="atg">København</span><span class="atg">Hvidovre</span><span class="atg">Frederiksberg</span><span class="atg">Valby</span><span class="atg">Roskilde</span><span class="atg">Holbæk</span><span class="atg">Høje Taastrup</span><span class="atg">Søborg</span><span class="atg">Sjælland</span>
+    </div>
+</div></section>
+
+<section class="ctasec sec"><div class="w"><div class="ctac">
+    <h2>Klar til at udnytte dit loft?</h2>
+    <p>Uanset du er boligforening, andelsboligforening eller privat ejer — vi tilbyder et uforpligtende møde for at vurdere jeres potentiale.</p>
+    <div class="ctaa">
+        <a href="#kontakt" class="btn btnw">Book et uforpligtende møde</a>
+        <a href="tel:+4535134989" class="btn btn-o" style="border-color:rgba(255,255,255,.4);color:#fff"><svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg> +45 35 13 49 89</a>
+    </div>
+</div></div></section>
+
+<section class="sec" id="kontakt">
+    <div class="w">
+        <div class="sh"><span class="slbl">Kontakt</span><h2 class="st">Lad os høre fra dig</h2><p class="sd">Skriv til os eller ring — vi vender tilbage inden for 24 timer.</p></div>
+        <div class="cg">
+            <div>
+                <div class="cof"><h4><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg> Hovedkontor — Holbæk</h4>
+                    <div class="cdt"><div class="cdi"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg></div><div class="cdtTxt"><strong>Adresse</strong>Ahlgade 1C, 4300 Holbæk</div></div>
+                    <div class="cdt"><div class="cdi"><svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></div><div class="cdtTxt"><strong>Telefon</strong><a href="tel:+4535134989">+45 35 13 49 89</a></div></div>
+                    <div class="cdt"><div class="cdi"><svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg></div><div class="cdtTxt"><strong>Email</strong><a href="mailto:administration@2-t.dk">administration@2-t.dk</a></div></div>
+                </div>
+                <div class="cof"><h4><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg> Sekundært kontor — Roskilde</h4>
+                    <div class="cdt"><div class="cdi"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg></div><div class="cdtTxt"><strong>Adresse</strong>Langebjergvænget 10A, 4000 Roskilde</div></div>
+                </div>
+                <div class="cdt"><div class="cdi"><svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg></div><div class="cdtTxt"><strong>Åbningstider</strong>Man–Fre 09:00–16:00</div></div>
+            </div>
+            <div class="cfrm">
+                <h3>Send os en besked</h3>
+                <form onsubmit="handleSubmit(event)">
+                    <div class="fr"><div class="fg"><label>Navn *</label><input type="text" name="name" required placeholder="Dit navn"></div><div class="fg"><label>Email *</label><input type="email" name="email" required placeholder="din@email.dk"></div></div>
+                    <div class="fg"><label>Telefon</label><input type="tel" name="phone" placeholder="+45 XX XX XX XX"></div>
+                    <div class="fg"><label>Besked *</label><textarea name="message" required placeholder="Fortæl os om dit behov..."></textarea></div>
+                    <button type="submit" class="btn btn-p fsub"><svg viewBox="0 0 24 24"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg> Send besked</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer><div class="w">
+    <div class="fg2">
+        <div class="fbrand"><div class="logo"><div class="logom">2T</div>Arkitekt & Ingeniør</div><p>Loft- og tagudvikling i Storkøbenhavn. Over 20 års erfaring. Gazelle 2017 & 2018.</p><div class="fsoc"><a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M12 2.04C6.5 2.04 2 6.53 2 12.06C2 17.06 5.66 21.21 10.44 21.96V14.96H7.9V12.06H10.44V9.85C10.44 7.34 11.93 5.96 14.15 5.96C15.21 5.96 16.12 6.04 16.39 6.08V8.7H14.86C13.64 8.7 13.4 9.28 13.4 10.12V12.06H16.34L15.86 14.96H13.4V21.96C18.19 21.21 21.86 17.06 21.86 12.06C21.86 6.53 17.35 2.04 12 2.04Z"/></svg></a><a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg></a></div></div>
+        <div class="fcol"><h4>Tjenester</h4><a href="#tjenester">Køb af loftrum</a><a href="#tjenester">Tagboliger</a><a href="#tjenester">Tagterrasser</a><a href="#tjenester">Totalrådgivning</a></div>
+        <div class="fcol"><h4>Virksomhed</h4><a href="#om-os">Om os</a><a href="#projekter">Projekter</a><a href="#hvorfor">Hvorfor 2T</a><a href="#kontakt">Kontakt</a></div>
+        <div class="fcol"><h4>Praktisk</h4><a href="tel:+4535134989">+45 35 13 49 89</a><a href="mailto:administration@2-t.dk">administration@2-t.dk</a><a href="#">Ahlgade 1C, Holbæk</a><a href="#">Man–Fre 09:00–16:00</a></div>
+    </div>
+    <div class="fb"><span>© 2026 2T Arkitekt & Ingeniør (2T ApS). Alle rettigheder forbeholdes. CVR: 29197237.</span><span>Lavet med ❤️ på Sjælland</span></div>
+</div></footer>
+
+<script>
+document.getElementById('nav').addEventListener('click',function(e){if(e.target.tagName==='A')this.classList.remove('active')});
+document.querySelectorAll('a[href^="#"]').forEach(a=>{a.addEventListener('click',function(e){e.preventDefault();const t=document.querySelector(this.getAttribute('href'));if(t){const o=80;window.scrollTo({top:t.getBoundingClientRect().top+window.pageYOffset-o,behavior:'smooth'})}})});
+function handleSubmit(e){e.preventDefault();const f=e.target,n=f.name.value.trim(),em=f.email.value.trim(),m=f.message.value.trim();if(!n||!em||!m){alert('Udfyld venligst alle felter.');return}if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)){alert('Indtast en gyldig email.');return}alert('Tak for din besked, '+n+'! Vi vender tilbage hurtigst muligt.');f.reset()}
+const obs=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.style.opacity='1';e.target.style.transform='translateY(0)'}})},{threshold:.1});
+document.querySelectorAll('.sc,.wc,.pc').forEach(el=>{el.style.opacity='0';el.style.transform='translateY(20px)';el.style.transition='opacity .6s ease,transform .6s ease';obs.observe(el)});
+</script>
+</body>
+</html>
